@@ -1,70 +1,441 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#10141f">
-  <meta name="description" content="Offline-first reasoning practice platform with chapter-wise study, mixed mocks, saved progress, and worked explanations.">
-  <title>Champions Reasoning Arena</title>
-  <link rel="manifest" href="manifest.json">
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Champion's Reasoning Mock Platform 2026 — Guidely-Style Exam Suite</title>
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <div class="app-shell" id="appShell">
-    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
-      <div class="brand">
-        <div class="brand-mark"><span>CR</span><i></i></div>
-        <div class="brand-copy"><strong>Champions</strong><span>REASONING ARENA</span></div>
-        <button class="icon-btn mobile-only" id="closeSidebar" aria-label="Close menu">×</button>
+  <!-- Top Navigation Bar -->
+  <header class="top-navbar">
+    <div class="brand-wrap" onclick="window.ChampionsApp.returnToDashboard()">
+      <div class="brand-logo">CR</div>
+      <div>
+        <div class="brand-title">Champion's Reasoning Mock Platform 2026</div>
+        <div class="brand-subtitle">Guidely-Style Exam Engine • 66 Modules (Prelims + Mains)</div>
       </div>
-      <div class="side-caption">WORKSPACE</div>
-      <nav class="side-nav" id="sideNav">
-        <button class="nav-item active" data-page="dashboard"><span class="nav-icon">⌂</span><span>Dashboard</span></button>
-        <button class="nav-item" data-page="practice"><span class="nav-icon">◎</span><span>Practice</span><span class="nav-pill">2 modes</span></button>
-        <button class="nav-item" data-page="mocks"><span class="nav-icon">◷</span><span>Mock tests</span></button>
-        <button class="nav-item" data-page="review"><span class="nav-icon">▤</span><span>Solution review</span></button>
-        <button class="nav-item" data-page="bookmarks"><span class="nav-icon">☆</span><span>Bookmarks</span></button>
-      </nav>
-      <div class="side-caption side-caption-spaced">YOUR PERFORMANCE</div>
-      <nav class="side-nav">
-        <button class="nav-item" data-page="analytics"><span class="nav-icon">⌁</span><span>Analytics</span></button>
-        <button class="nav-item" data-page="settings"><span class="nav-icon">⚙</span><span>Settings & backup</span></button>
-      </nav>
-      <div class="side-bottom">
-        <div class="local-card">
-          <div class="local-pulse"><span></span></div>
-          <div><strong>Offline-ready</strong><p>Question bank saved on this device</p></div>
-        </div>
-        <div class="sidebar-foot">BUILD 1.0 · LOCAL-FIRST</div>
+    </div>
+    <div class="nav-actions">
+      <div class="storage-pill" title="Entire Question & Solution Bank is cached in your browser's LocalStorage">
+        <span class="dot"></span>
+        <span id="storage-status-text">Offline Ready</span>
       </div>
-    </aside>
-    <div class="mobile-scrim" id="mobileScrim"></div>
+      <button class="icon-btn" id="btn-theme-toggle" title="Toggle Dark / Light Mode (Saved in LocalStorage)">
+        <span>☀️</span> <span>Light Mode</span>
+      </button>
+      <button class="icon-btn" id="btn-fullscreen" title="Toggle Full-Screen Exam Mode">
+        <span>⛶</span> <span>Full Screen</span>
+      </button>
+      <button class="icon-btn" id="btn-open-settings" title="Default Platform Settings (Saved in LocalStorage)">
+        <span>⚙️</span> <span>Settings</span>
+      </button>
+    </div>
+  </header>
 
-    <div class="main-shell">
-      <header class="topbar">
-        <div class="topbar-left">
-          <button class="icon-btn mobile-only" id="openSidebar" aria-label="Open menu">☰</button>
-          <div class="breadcrumb"><span>Reasoning</span><b>/</b><strong id="pageCrumb">Dashboard</strong></div>
+  <!-- ====================================================================
+       DASHBOARD VIEW (CHAPTER-WISE & MIXED PRACTICE MODES)
+       ==================================================================== -->
+  <main class="dashboard-view" id="dashboard-view">
+    <section class="hero-card">
+      <div class="hero-left">
+        <h1>Champion's Reasoning Rank File 2026 — Complete Mock Suite</h1>
+        <p>Practice all 66 Prelims & Mains modules with step-by-step solutions and final arrangement diagrams. Questions & solutions are stored locally in one single time, and solved questions automatically never repeat.</p>
+        <div class="hero-badges">
+          <span class="hero-badge">✓ 35 Prelims Modules</span>
+          <span class="hero-badge">✓ 31 Mains Modules</span>
+          <span class="hero-badge">✓ Non-Repeating Solved Filter</span>
+          <span class="hero-badge">✓ Split-Pane Guidely Exam UI</span>
+          <span class="hero-badge" id="kpi-custom-q">+42 Bonus Qs</span>
         </div>
-        <div class="topbar-actions">
-          <label class="global-search"><span>⌕</span><input id="globalSearch" type="search" placeholder="Find a chapter…" aria-label="Search chapters"><kbd>Ctrl K</kbd></label>
-          <button class="icon-btn top-theme" id="themeToggle" aria-label="Toggle theme" title="Toggle dark mode">☼</button>
-          <button class="icon-btn" id="fullscreenToggle" aria-label="Toggle full screen" title="Full screen">⛶</button>
-          <div class="profile-chip"><span class="profile-avatar">R</span><span class="profile-text"><strong>Reasoning</strong><small>Self practice</small></span></div>
+      </div>
+      <div class="kpi-grid">
+        <div class="kpi-box">
+          <div class="kpi-val" id="kpi-total-q">2,601</div>
+          <div class="kpi-lbl">Total Questions & Solutions</div>
         </div>
-      </header>
+        <div class="kpi-box">
+          <div class="kpi-val" id="kpi-solved-q">0 (0%)</div>
+          <div class="kpi-lbl">Solved (Never Repeats)</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-val" id="kpi-remaining-q">2,601</div>
+          <div class="kpi-lbl">Fresh Unsolved Questions</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-val" id="kpi-bookmarks">0</div>
+          <div class="kpi-lbl">Bookmarked Questions</div>
+        </div>
+      </div>
+    </section>
 
-      <main id="pageContent" class="page-content" tabindex="-1">
-        <div class="boot-screen"><div class="spinner"></div><p>Preparing your reasoning workspace…</p></div>
-      </main>
-      <footer class="app-footer"><span>Champions Reasoning Arena</span><span><i></i> Progress stays on this browser</span></footer>
+    <!-- Practice Mode Switcher Bar -->
+    <div class="mode-tabs-bar">
+      <div class="mode-tabs">
+        <button class="mode-tab active" data-tab="chapter" onclick="window.ChampionsApp.switchTab('chapter')">
+          📚 1. Chapter-Wise Practice (66 Modules)
+        </button>
+        <button class="mode-tab" data-tab="mixed" onclick="window.ChampionsApp.switchTab('mixed')">
+          🔀 2. Mixed Mock Practice (Custom / Full Mock)
+        </button>
+        <button class="mode-tab" data-tab="bookmarks" onclick="window.ChampionsApp.switchTab('bookmarks')">
+          ★ Bookmarks & Saved Puzzles
+        </button>
+        <button class="mode-tab" data-tab="analytics" onclick="window.ChampionsApp.switchTab('analytics')">
+          📊 Test History & Offline Storage
+        </button>
+      </div>
+      <div style="font-size:12.5px; font-weight:600; color:var(--text-muted);" id="modules-showing-count">
+        Showing 66 of 66 Modules
+      </div>
+    </div>
+
+    <!-- TAB 1: CHAPTER-WISE PRACTICE -->
+    <section id="tab-content-chapter">
+      <div class="mode-tabs-bar" style="margin-bottom:18px;">
+        <div class="filter-controls" style="width:100%; justify-content:space-between;">
+          <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+            <select class="select-control" id="filter-stage">
+              <option value="ALL">All Stages (Prelims + Mains)</option>
+              <option value="Prelims">Prelims Only (35 Modules)</option>
+              <option value="Mains">Mains Only (31 Modules)</option>
+            </select>
+            <select class="select-control" id="filter-category">
+              <option value="ALL">All Topic Categories</option>
+            </select>
+            <input type="text" class="input-control" id="filter-search" placeholder="Search module ID or topic (e.g., Floor, Syllogism)..." style="min-width:260px;" />
+          </div>
+          <label class="toggle-chip" title="When checked, solved questions are automatically skipped so they never repeat">
+            <input type="checkbox" id="filter-unsolved-toggle" checked />
+            <span>Do Not Repeat Solved Questions</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="modules-grid" id="modules-grid-container"></div>
+    </section>
+
+    <!-- TAB 2: MIXED MOCK PRACTICE -->
+    <section id="tab-content-mixed" style="display:none;">
+      <div class="mixed-builder-grid">
+        <div class="panel-card">
+          <h2>Mixed Mock Test Generator</h2>
+          <p class="sub">Simulate real IBPS/SBI PO Prelims & Mains exams or build a custom multi-topic mixed practice test. Solved questions are automatically excluded so every mock is 100% fresh.</p>
+
+          <div class="preset-grid">
+            <div class="preset-card selected" data-preset="prelims35" onclick="window.ChampionsApp.selectMixedPreset('prelims35')">
+              <h3>⚡ IBPS/SBI PO Prelims Full Mock</h3>
+              <p>35 Questions • 20 Minutes • Mixed Prelims Topics</p>
+            </div>
+            <div class="preset-card" data-preset="mains45" onclick="window.ChampionsApp.selectMixedPreset('mains45')">
+              <h3>🏆 IBPS/SBI PO Mains Full Mock</h3>
+              <p>45 Questions • 45 Minutes • High-Level Mains Mix</p>
+            </div>
+            <div class="preset-card" data-preset="speed20" onclick="window.ChampionsApp.selectMixedPreset('speed20')">
+              <h3>🚀 Rapid Speed Booster</h3>
+              <p>20 Questions • 12 Minutes • Super Fast Target</p>
+            </div>
+            <div class="preset-card" data-preset="customBonus" onclick="window.ChampionsApp.selectMixedPreset('customBonus')">
+              <h3>★ Newly Added Bonus Questions</h3>
+              <p>42 Author-Crafted Questions • 30 Minutes</p>
+            </div>
+          </div>
+
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(160px, 1fr)); gap:12px; margin-bottom:16px;">
+            <div class="form-group">
+              <label>Exam Stage</label>
+              <select class="select-control" id="mixed-stage-select" style="width:100%;">
+                <option value="Prelims">Prelims</option>
+                <option value="Mains">Mains</option>
+                <option value="ALL">Both (Prelims + Mains)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Number of Questions</label>
+              <input type="number" class="input-control" id="mixed-count-input" value="35" min="5" max="100" style="width:100%;" />
+            </div>
+            <div class="form-group">
+              <label>Time Limit (Minutes)</label>
+              <input type="number" class="input-control" id="mixed-time-input" value="20" min="5" max="180" style="width:100%;" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="toggle-chip" style="display:inline-flex;">
+              <input type="checkbox" id="mixed-unsolved-only" checked />
+              <span>Exclude Previously Solved Questions (Never Repeat Solved Questions)</span>
+            </label>
+          </div>
+
+          <button class="btn btn-primary" style="width:100%; padding:13px; font-size:15px;" onclick="window.ChampionsApp.startMixedMock()">
+            🚀 Launch Mixed Mock Test Now
+          </button>
+        </div>
+
+        <div class="panel-card">
+          <h2>Include Specific Topic Categories</h2>
+          <p class="sub">Select which reasoning topics to include in your mixed practice pool.</p>
+          <div style="display:flex; gap:8px; margin-bottom:10px;">
+            <button class="btn btn-secondary btn-sm" onclick="document.querySelectorAll('.mixed-topic-cb').forEach(c => c.checked = true)">Select All</button>
+            <button class="btn btn-secondary btn-sm" onclick="document.querySelectorAll('.mixed-topic-cb').forEach(c => c.checked = false)">Clear All</button>
+          </div>
+          <div class="topic-checkbox-grid" id="mixed-topics-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: BOOKMARKS -->
+    <section id="tab-content-bookmarks" style="display:none;">
+      <div id="bookmarks-list-container"></div>
+    </section>
+
+    <!-- TAB 4: ANALYTICS & STORAGE -->
+    <section id="tab-content-analytics" style="display:none;">
+      <div id="analytics-list-container"></div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       GUIDELY-STYLE MOCK EXAM ENGINE VIEW
+       ==================================================================== -->
+  <section class="exam-view" id="exam-view">
+    <div class="exam-subheader">
+      <div class="exam-title-info">
+        <button class="btn btn-secondary btn-sm" onclick="window.ChampionsApp.returnToDashboard()">← Exit to Dashboard</button>
+        <h2 id="exam-header-title">Module Practice</h2>
+        <span class="badge badge-prelims" id="exam-header-mode">Chapter-Wise</span>
+      </div>
+      <div class="exam-timers-wrap">
+        <div class="timer-box" title="Time spent on current question">
+          <span>Q. Time:</span>
+          <span id="exam-q-timer">00:00</span>
+          <span class="speed-target-pill speed-superfast" id="exam-speed-badge">⚡ Super Fast</span>
+        </div>
+        <div class="timer-box" title="Remaining Mock Time">
+          <span>⏱ Time Left:</span>
+          <span id="exam-total-timer">20:00</span>
+        </div>
+        <button class="btn btn-secondary btn-sm" onclick="window.ChampionsApp.toggleScratchpad()">✏️ Rough Sheet</button>
+        <button class="btn btn-secondary btn-sm" onclick="window.ChampionsApp.toggleMobilePalette()">🔢 Palette</button>
+      </div>
+    </div>
+
+    <div class="exam-workspace">
+      <div class="exam-left-stage">
+        <div class="question-topbar">
+          <div class="q-num-badge">
+            <span id="q-number-display">Question 1 of 40</span>
+            <span class="badge badge-cat" id="q-meta-pill">PRE-01</span>
+          </div>
+          <div class="q-marks-pills">
+            <span class="mark-pos">+1.00</span>
+            <span class="mark-neg">-0.25</span>
+            <button class="btn btn-secondary btn-sm" id="btn-bookmark-q" onclick="window.ChampionsApp.toggleBookmark()">☆ Bookmark</button>
+            <button class="btn btn-secondary btn-sm" onclick="window.ChampionsApp.toggleInstantSolution()">💡 View Solution</button>
+          </div>
+        </div>
+
+        <!-- Split Pane: Left = Directions / Puzzle Set, Right = Question + Options + Solution -->
+        <div class="question-split-container" id="question-split-container">
+          <div class="directions-pane" id="directions-pane">
+            <h4>
+              <span>📋 Puzzle / Set Directions</span>
+              <span style="font-size:11px; color:var(--text-muted);">Scrollable Reference</span>
+            </h4>
+            <div class="directions-body" id="directions-body"></div>
+          </div>
+
+          <div class="question-pane" id="question-pane">
+            <div class="question-stem" id="question-stem-text"></div>
+            <div class="options-list" id="options-list-container"></div>
+
+            <div class="solution-box" id="instant-solution-box" style="display:none;">
+              <div class="solution-box-header">
+                <h4>✓ Step-by-Step Solution & Final Diagram</h4>
+                <span class="badge" style="background:var(--success-soft); color:var(--success);" id="instant-solution-ans">Correct Answer: (A)</span>
+              </div>
+              <div class="solution-content" id="instant-solution-content"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Exam Bottom Navigation Bar -->
+        <div class="exam-bottom-bar">
+          <div class="bottom-left-btns">
+            <button class="btn btn-purple" onclick="window.ChampionsApp.markForReviewAndNext()">Mark for Review & Next</button>
+            <button class="btn btn-secondary" onclick="window.ChampionsApp.clearResponse()">Clear Response</button>
+          </div>
+          <div class="bottom-right-btns">
+            <button class="btn btn-secondary" id="btn-prev-q" onclick="window.ChampionsApp.prevQuestion()">← Previous</button>
+            <button class="btn btn-primary" onclick="window.ChampionsApp.saveAndNext()">Save & Next →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Question Palette Sidebar -->
+      <aside class="exam-right-palette" id="exam-right-palette">
+        <div class="palette-header">
+          <span>Question Palette</span>
+          <span style="font-size:11.5px; color:var(--text-muted);">Guidely View</span>
+        </div>
+        <div class="palette-legend">
+          <div class="legend-item"><span class="p-badge p-answered" id="legend-answered">0</span> Answered</div>
+          <div class="legend-item"><span class="p-badge p-not-answered" id="legend-not-answered">0</span> Not Answered</div>
+          <div class="legend-item"><span class="p-badge p-not-visited" id="legend-not-visited">0</span> Not Visited</div>
+          <div class="legend-item"><span class="p-badge p-marked" id="legend-marked">0</span> Marked Review</div>
+          <div class="legend-item" style="grid-column:1 / -1;"><span class="p-badge p-answered-marked" id="legend-answered-marked">0</span> Answered & Marked for Review</div>
+        </div>
+        <div class="palette-grid-wrap">
+          <div class="palette-grid" id="palette-buttons-grid"></div>
+        </div>
+        <div class="palette-footer">
+          <button class="btn btn-success" style="width:100%; padding:11px;" onclick="window.ChampionsApp.openSubmitModal()">
+            ✓ Submit Mock Test
+          </button>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Floating Interactive Scratchpad / Rough Sheet -->
+    <div class="scratchpad-overlay" id="scratchpad-overlay">
+      <div class="scratchpad-header">
+        <span>✏️ Interactive Rough Sheet / Diagram Scratchpad</span>
+        <div style="display:flex; gap:6px;">
+          <button class="btn btn-secondary btn-sm" style="padding:2px 8px; font-size:11px;" onclick="window.ChampionsApp.clearScratchpad()">Clear</button>
+          <button class="btn btn-danger btn-sm" style="padding:2px 8px; font-size:11px;" onclick="window.ChampionsApp.toggleScratchpad()">✕</button>
+        </div>
+      </div>
+      <canvas class="scratchpad-canvas" id="scratchpad-canvas"></canvas>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       POST-TEST RESULTS & SOLUTIONS REVIEW SCREEN
+       ==================================================================== -->
+  <section class="results-view" id="results-view">
+    <div class="panel-card" style="margin-bottom:22px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:14px;">
+      <div>
+        <h2 id="res-title-heading">Mock Test Performance Report</h2>
+        <p class="sub" id="res-subtitle-meta" style="margin-bottom:0;"></p>
+      </div>
+      <div style="display:flex; gap:10px;">
+        <button class="btn btn-primary" onclick="window.ChampionsApp.returnToDashboard()">← Back to Practice Dashboard</button>
+      </div>
+    </div>
+
+    <div class="scorecard-grid">
+      <div class="score-tile">
+        <div class="val" style="color:var(--accent-primary);" id="res-score-val">0 / 35</div>
+        <div class="lbl">Net Score</div>
+      </div>
+      <div class="score-tile">
+        <div class="val" style="color:var(--success);" id="res-correct-val">0</div>
+        <div class="lbl">Correct (+1.0)</div>
+      </div>
+      <div class="score-tile">
+        <div class="val" style="color:var(--danger);" id="res-wrong-val">0</div>
+        <div class="lbl">Incorrect (-0.25)</div>
+      </div>
+      <div class="score-tile">
+        <div class="val" style="color:var(--text-muted);" id="res-unattempted-val">0</div>
+        <div class="lbl">Unattempted</div>
+      </div>
+      <div class="score-tile">
+        <div class="val" style="color:var(--purple);" id="res-accuracy-val">0%</div>
+        <div class="lbl">Accuracy</div>
+      </div>
+      <div class="score-tile">
+        <div class="val" style="color:var(--warning);" id="res-time-val">00:00</div>
+        <div class="lbl">Total Time</div>
+      </div>
+    </div>
+
+    <div class="mode-tabs-bar" style="margin-bottom:18px;">
+      <div style="font-weight:700;">Detailed Step-by-Step Solutions & Arrangement Diagrams</div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button class="btn btn-primary btn-sm" onclick="window.ChampionsApp.renderSolutionsReviewList('ALL')">All Questions</button>
+        <button class="btn btn-secondary btn-sm" onclick="window.ChampionsApp.renderSolutionsReviewList('CORRECT')">✓ Correct Only</button>
+        <button class="btn btn-secondary btn-sm" onclick="window.ChampionsApp.renderSolutionsReviewList('WRONG')">✗ Wrong Only</button>
+        <button class="btn btn-secondary btn-sm" onclick="window.ChampionsApp.renderSolutionsReviewList('UNATTEMPTED')">Unattempted</button>
+      </div>
+    </div>
+
+    <div id="solutions-review-list"></div>
+  </section>
+
+  <!-- ====================================================================
+       MODALS (SUBMIT CONFIRMATION & DEFAULT SETTINGS)
+       ==================================================================== -->
+  <div class="modal-backdrop" id="submit-confirm-modal">
+    <div class="modal-card">
+      <h3>Submit Mock Test?</h3>
+      <div id="submit-modal-summary"></div>
+      <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:18px;">
+        <button class="btn btn-secondary" onclick="window.ChampionsApp.closeSubmitModal()">Resume Test</button>
+        <button class="btn btn-success" onclick="window.ChampionsApp.finalizeExamSubmission()">Confirm & View Solutions</button>
+      </div>
     </div>
   </div>
-  <div id="toastRoot" class="toast-root" aria-live="polite" aria-atomic="true"></div>
-  <div id="modalRoot"></div>
-  <input type="file" id="restoreFile" accept="application/json,.json" hidden>
 
-  <script src="assets/question-bank.js"></script>
-  <script src="app.js"></script>
+  <div class="modal-backdrop" id="settings-modal">
+    <div class="modal-card">
+      <h3>Default Platform Settings (Saved in LocalStorage)</h3>
+      <p style="font-size:12.5px; color:var(--text-muted); margin-bottom:16px;">
+        All preferences below are automatically saved in your browser's LocalStorage and applied across every practice session.
+      </p>
+
+      <div class="form-group">
+        <label>Default Practice Mode on Launch</label>
+        <select class="select-control" id="set-default-mode" style="width:100%;">
+          <option value="chapter">Chapter-Wise Practice (66 Modules)</option>
+          <option value="mixed">Mixed Mock Practice</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Question Font Size Scale</label>
+        <select class="select-control" id="set-font-scale" style="width:100%;">
+          <option value="0.92">Compact (92%)</option>
+          <option value="1">Standard Guidely Size (100%)</option>
+          <option value="1.08">Large (108%)</option>
+          <option value="1.15">Extra Large (115%)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label class="toggle-chip" style="width:100%;">
+          <input type="checkbox" id="set-unsolved-only" checked />
+          <span>Never Repeat Solved Questions (Exclude Solved by Default)</span>
+        </label>
+      </div>
+
+      <div class="form-group">
+        <label class="toggle-chip" style="width:100%;">
+          <input type="checkbox" id="set-instant-sol" />
+          <span>Always Show Solution & Diagram Immediately While Practicing</span>
+        </label>
+      </div>
+
+      <div class="form-group">
+        <label class="toggle-chip" style="width:100%;">
+          <input type="checkbox" id="set-timer-enabled" checked />
+          <span>Enable Countdown Exam Timer</span>
+        </label>
+      </div>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-top:20px; padding-top:14px; border-top:1px solid var(--border-color);">
+        <button class="btn btn-danger btn-sm" onclick="window.ChampionsApp.resetSolvedQuestions()">Reset Solved History</button>
+        <div style="display:flex; gap:8px;">
+          <button class="btn btn-secondary" onclick="window.ChampionsApp.closeSettingsModal()">Cancel</button>
+          <button class="btn btn-primary" onclick="window.ChampionsApp.applySettingsModal()">Save Defaults</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-notification" id="toast-notification">Saved!</div>
+
+  <script src="js/questions-data.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
