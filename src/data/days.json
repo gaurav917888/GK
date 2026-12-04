@@ -1,0 +1,803 @@
+[
+{
+"m": 1,
+"d": 1,
+"name": "Global Family Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 1,
+"d": 9,
+"name": "Pravasi Bharatiya Diwas",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 1,
+"d": 10,
+"name": "World Hindi Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 1,
+"d": 12,
+"name": "National Youth Day",
+"star": true,
+"note": "Swami Vivekananda",
+"verify": false,
+"when": ""
+},
+{
+"m": 1,
+"d": 15,
+"name": "Army Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 1,
+"d": 25,
+"name": "Tourism Day (as written; National Tourism Day)",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 2,
+"d": 2,
+"name": "World Wetland Day",
+"star": true,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 2,
+"d": 4,
+"name": "World Cancer Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 2,
+"d": 13,
+"name": "National Women's Day",
+"star": true,
+"note": "Sarojini Naidu",
+"verify": false,
+"when": ""
+},
+{
+"m": 2,
+"d": 28,
+"name": "National Science Day",
+"star": true,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 3,
+"d": 8,
+"name": "Women's Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 3,
+"d": null,
+"name": "Commonwealth Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": "2nd Monday of March"
+},
+{
+"m": 3,
+"d": 20,
+"name": "International Day of Happiness",
+"star": true,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 3,
+"d": 22,
+"name": "World Water Day",
+"star": true,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 3,
+"d": 23,
+"name": "Shaheed Diwas",
+"star": false,
+"note": "Bhagat Singh / Sukhdev (Rajguru not written in the note)",
+"verify": false,
+"when": ""
+},
+{
+"m": 3,
+"d": 27,
+"name": "World Theatre Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 4,
+"d": 5,
+"name": "National Maritime Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 4,
+"d": 7,
+"name": "World Health Day (WHO)",
+"star": true,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 4,
+"d": 10,
+"name": "Homeopathy Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 4,
+"d": 14,
+"name": "Ambedkar Jayanti",
+"star": true,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 4,
+"d": 18,
+"name": "World Heritage Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 4,
+"d": 21,
+"name": "Indian Civil Service Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 4,
+"d": 22,
+"name": "International Mother Earth Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 4,
+"d": 23,
+"name": "Book & Copyright Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 4,
+"d": 24,
+"name": "Panchayat Diwas",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 5,
+"d": 1,
+"name": "International Labour Day",
+"star": true,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 5,
+"d": 3,
+"name": "Press Freedom Day",
+"star": true,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 5,
+"d": 8,
+"name": "World Red Cross Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 5,
+"d": null,
+"name": "Mother's Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": "2nd Sunday of May"
+},
+{
+"m": 5,
+"d": 11,
+"name": "National Technology Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 5,
+"d": 12,
+"name": "International Nurses Day",
+"star": true,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 5,
+"d": 15,
+"name": "International Family Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 5,
+"d": 31,
+"name": "No Tobacco / No Smoking Day (as written)",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 6,
+"d": 1,
+"name": "World Milk Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 6,
+"d": 5,
+"name": "World Environment Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 6,
+"d": 7,
+"name": "World Food Safety Day (FAO)",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 6,
+"d": 8,
+"name": "Ocean Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 6,
+"d": 21,
+"name": "International Day of Yoga",
+"star": true,
+"note": "Marked 'Most Imp' in the note",
+"verify": false,
+"when": ""
+},
+{
+"m": 6,
+"d": 29,
+"name": "Statistics Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 7,
+"d": 1,
+"name": "Doctors' Day / CA Day / SBI Day / GST Day",
+"star": false,
+"note": "All four are written together against 1 July",
+"verify": false,
+"when": ""
+},
+{
+"m": 7,
+"d": 4,
+"name": "International Cooperation Day (as written)",
+"star": false,
+"note": "",
+"verify": true,
+"when": ""
+},
+{
+"m": 7,
+"d": 11,
+"name": "World Population Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 7,
+"d": 12,
+"name": "International Day of Hope (as written)",
+"star": false,
+"note": "",
+"verify": true,
+"when": ""
+},
+{
+"m": 7,
+"d": 18,
+"name": "Nelson Mandela Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 7,
+"d": 20,
+"name": "Chess Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 7,
+"d": 23,
+"name": "National Broadcasting Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 7,
+"d": 24,
+"name": "Income Tax Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 7,
+"d": 26,
+"name": "Kargil Vijay Diwas",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 7,
+"d": 27,
+"name": "CRPF Foundation Day (as written)",
+"star": false,
+"note": "",
+"verify": true,
+"when": ""
+},
+{
+"m": 7,
+"d": 29,
+"name": "Global Tiger Day",
+"star": true,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 8,
+"d": 6,
+"name": "Hiroshima Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 8,
+"d": 7,
+"name": "National Javelin Day",
+"star": true,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 8,
+"d": 8,
+"name": "Quit India Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 8,
+"d": 10,
+"name": "World Lion Day",
+"star": true,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 8,
+"d": 12,
+"name": "International Youth Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 8,
+"d": 12,
+"name": "World Elephant Day",
+"star": true,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 8,
+"d": 23,
+"name": "National Space Day",
+"star": true,
+"note": "Written with (2023)",
+"verify": false,
+"when": ""
+},
+{
+"m": 8,
+"d": 27,
+"name": "World Lake Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 8,
+"d": null,
+"name": "Sanskrit Day",
+"star": true,
+"note": "Date is hard to read in the handwriting; check before use",
+"verify": true,
+"when": ""
+},
+{
+"m": 8,
+"d": 29,
+"name": "National Sports Day",
+"star": true,
+"note": "Major Dhyan Chand",
+"verify": false,
+"when": ""
+},
+{
+"m": 9,
+"d": 5,
+"name": "Teachers' Day",
+"star": false,
+"note": "Radhakrishnan",
+"verify": false,
+"when": ""
+},
+{
+"m": 9,
+"d": 8,
+"name": "World Literacy Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 9,
+"d": 15,
+"name": "Engineers' Day",
+"star": true,
+"note": "Visvesvaraya; the note also writes 15 Sep Democracy Day",
+"verify": false,
+"when": ""
+},
+{
+"m": 9,
+"d": 15,
+"name": "International Day of Democracy (as written: Democracy Day)",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 9,
+"d": 16,
+"name": "World Ozone Day",
+"star": true,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 9,
+"d": 21,
+"name": "International Day of Peace",
+"star": true,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 9,
+"d": 27,
+"name": "World Tourism Day",
+"star": true,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 10,
+"d": 2,
+"name": "Gandhi Jayanti / Lal Bahadur Shastri birth anniversary",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 10,
+"d": null,
+"name": "World Habitat Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": "1st Monday of October"
+},
+{
+"m": 10,
+"d": 5,
+"name": "World Teachers' Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 10,
+"d": 8,
+"name": "Indian Air Force Day",
+"star": true,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 10,
+"d": 16,
+"name": "World Food Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 10,
+"d": 24,
+"name": "UN Day",
+"star": true,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 11,
+"d": 11,
+"name": "National Education Day",
+"star": false,
+"note": "Maulana Azad",
+"verify": false,
+"when": ""
+},
+{
+"m": 11,
+"d": 16,
+"name": "National Press Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 11,
+"d": 19,
+"name": "World Citizen Day (as written)",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 11,
+"d": 21,
+"name": "World Television Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 11,
+"d": 26,
+"name": "National Law / Constitution Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 12,
+"d": 1,
+"name": "World AIDS Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 12,
+"d": 2,
+"name": "National Pollution Prevention Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 12,
+"d": 4,
+"name": "Navy Day",
+"star": true,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 12,
+"d": 7,
+"name": "International Civil Aviation Day",
+"star": true,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 12,
+"d": 10,
+"name": "Human Rights Day",
+"star": true,
+"note": "Drawn as the most-circled day on the page",
+"verify": false,
+"when": ""
+},
+{
+"m": 12,
+"d": 23,
+"name": "Kisan Diwas (National Farmers' Day)",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 12,
+"d": 24,
+"name": "National Consumer Day",
+"star": false,
+"note": "",
+"verify": false,
+"when": ""
+},
+{
+"m": 11,
+"d": 27,
+"name": "International Day for the Elimination of Child Early & Forced Marriage",
+"star": true,
+"note": "Listed under 'New Days (introduced recently)' - marked Imp. Verify against the UN calendar before relying on it.",
+"verify": true,
+"when": ""
+},
+{
+"m": 1,
+"d": 28,
+"name": "International Day of Peaceful Coexistence (as written)",
+"star": true,
+"note": "Listed under 'New Days'; the handwriting reads 28 January. Verify against the UN calendar.",
+"verify": true,
+"when": ""
+},
+{
+"m": 4,
+"d": 21,
+"name": "International Day of Women in Industry (as written)",
+"star": true,
+"note": "Listed under 'New Days'. Verify against the UN calendar.",
+"verify": true,
+"when": ""
+},
+{
+"m": 4,
+"d": 22,
+"name": "International Day of Planet Greening (as written)",
+"star": true,
+"note": "Listed under 'New Days'. Verify against the UN calendar.",
+"verify": true,
+"when": ""
+}
+]

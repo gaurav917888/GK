@@ -1,0 +1,816 @@
+[
+ {
+  "id": "rbi",
+  "name": "RBI (Reserve Bank of India)",
+  "type": "Regulator & Institution",
+  "aliases": [
+   "RBI",
+   "Reserve Bank of India",
+   "RBI Governor"
+  ],
+  "intro": [
+   "RBI is India's central bank and banking regulator. In the supplied notes it oversees payment systems such as UPI, issues the e-rupee (CBDC), runs the monetary-policy tools (repo, reverse repo, SDF) and has regulated Housing Finance Companies since 9 August 2019.",
+   "Governor: Sanjay Malhotra (26th Governor), as stated in the lecture notes."
+  ],
+  "related": [
+   "monetary-policy",
+   "cbdc",
+   "upi",
+   "payment-systems",
+   "basel-npa",
+   "dpi",
+   "inflation",
+   "aifi",
+   "ministry-of-finance",
+   "people"
+  ],
+  "core": true,
+  "hot": true
+ },
+ {
+  "id": "monetary-policy",
+  "name": "Monetary Policy, MPC & Liquidity Tools",
+  "type": "Concept",
+  "aliases": [
+   "monetary policy",
+   "Monetary Policy Committee",
+   "MPC",
+   "repo rate",
+   "Repo",
+   "Reverse repo",
+   "reverse repo",
+   "SDF",
+   "Standing Deposit Facility",
+   "MSF",
+   "LAF",
+   "CRR",
+   "SLR",
+   "policy rate",
+   "calibrated tightening"
+  ],
+  "intro": [
+   "Monetary policy is the RBI's rate and liquidity framework. The notes compare three corridor tools: repo (RBI lends against collateral), reverse repo (RBI absorbs against collateral) and SDF (RBI absorbs without collateral, overnight).",
+   "Lecture notes record the MPC raising the repo rate by 25 bp to 5.50% with CPI inflation at 6.1% (tolerance band 2-6%)."
+  ],
+  "related": [
+   "rbi",
+   "inflation",
+   "basel-npa"
+  ],
+  "core": true,
+  "hot": true
+ },
+ {
+  "id": "inflation",
+  "name": "Inflation (CPI & WPI)",
+  "type": "Concept",
+  "aliases": [
+   "inflation",
+   "CPI",
+   "WPI"
+  ],
+  "intro": [
+   "Inflation figures appear with the MPC decision in the lecture notes (CPI 6.1%, WPI 12.29%, CPI base year 2024) and in the IMF WEO global headline-inflation forecasts."
+  ],
+  "related": [
+   "monetary-policy",
+   "imf",
+   "rbi"
+  ],
+  "core": true
+ },
+ {
+  "id": "basel-npa",
+  "name": "Prudential Norms: Basel III, LCR, CRAR & NPA",
+  "type": "Concept",
+  "aliases": [
+   "Basel III",
+   "Basel",
+   "LCR",
+   "Liquidity Coverage Ratio",
+   "CRAR",
+   "capital adequacy",
+   "NPA",
+   "NPAs",
+   "Gross NPA",
+   "Net NPA",
+   "slippage ratio"
+  ],
+  "intro": [
+   "Prudential norms covered in the notes: Basel III (liquidity LCR vs capital CRAR) and asset-quality indicators such as Gross NPA and Net NPA."
+  ],
+  "related": [
+   "rbi",
+   "monetary-policy"
+  ],
+  "core": true
+ },
+ {
+  "id": "cbdc",
+  "name": "CBDC / Digital Rupee",
+  "type": "Concept",
+  "aliases": [
+   "CBDC",
+   "Digital Rupee",
+   "e-rupee",
+   "e₹"
+  ],
+  "intro": [
+   "CBDC (e-rupee) is digital sovereign money issued by RBI; retail vs wholesale; P2P and P2M use; non-interest-bearing. It is not a UPI app or a prepaid wallet."
+  ],
+  "related": [
+   "rbi",
+   "upi",
+   "payment-systems"
+  ],
+  "core": true,
+  "hot": true
+ },
+ {
+  "id": "upi",
+  "name": "UPI & BHIM",
+  "type": "Concept",
+  "aliases": [
+   "UPI",
+   "BHIM",
+   "UZQR",
+   "Unified Payments Interface"
+  ],
+  "intro": [
+   "UPI is NPCI's interoperable real-time payment system (launched 2016, RBI oversight). BHIM is an app that uses UPI; NIPL is NPCI's international arm."
+  ],
+  "related": [
+   "npci",
+   "payment-systems",
+   "cbdc",
+   "rbi"
+  ],
+  "core": true,
+  "hot": true
+ },
+ {
+  "id": "npci",
+  "name": "NPCI & NIPL",
+  "type": "Regulator & Institution",
+  "aliases": [
+   "NPCI",
+   "NIPL",
+   "NPCI International"
+  ],
+  "intro": [
+   "NPCI is the retail payment infrastructure operator (UPI, NACH, RuPay, IMPS). NIPL = NPCI International Payments Ltd., the international arm that takes UPI abroad."
+  ],
+  "related": [
+   "upi",
+   "payment-systems",
+   "rbi"
+  ],
+  "core": true,
+  "hot": true
+ },
+ {
+  "id": "payment-systems",
+  "name": "Payment Systems (RTGS, NEFT, NACH, IMPS)",
+  "type": "Concept",
+  "aliases": [
+   "RTGS",
+   "NEFT",
+   "NACH",
+   "IMPS",
+   "UTR",
+   "e-Kuber",
+   "NDS-OM",
+   "CCIL",
+   "RuPay",
+   "payment system"
+  ],
+  "intro": [
+   "Core payment and settlement systems from the notes: RTGS UTR length is 22 characters; NACH is operated by NPCI for recurring/bulk payments; NDS-OM is owned/overseen by RBI and operated by CCIL."
+  ],
+  "related": [
+   "npci",
+   "upi",
+   "rbi"
+  ]
+ },
+ {
+  "id": "dpi",
+  "name": "Digital Public Infrastructure (ULI, CKYCR, TReDS)",
+  "type": "Concept",
+  "aliases": [
+   "ULI",
+   "Unified Lending Interface",
+   "RBIH",
+   "CKYCR",
+   "CERSAI",
+   "TReDS",
+   "RXIL",
+   "BHASHINI",
+   "DigiLocker"
+  ],
+  "intro": [
+   "Owner / operator / developer pairs to learn: ULI is developed by RBIH; CKYCR is maintained by CERSAI; TReDS (RXIL) finances MSME trade receivables."
+  ],
+  "related": [
+   "rbi",
+   "upi"
+  ]
+ },
+ {
+  "id": "sebi",
+  "name": "SEBI",
+  "type": "Regulator & Institution",
+  "aliases": [
+   "SEBI"
+  ],
+  "intro": [
+   "SEBI is the securities-market regulator in the notes: it regulates credit rating agencies and mutual funds. SEBI chairman Tuhin Kanta Pandey (11th) is named in the lecture notes."
+  ],
+  "related": [
+   "rbi",
+   "irdai",
+   "pfrda"
+  ],
+  "core": true
+ },
+ {
+  "id": "nabard",
+  "name": "NABARD",
+  "type": "Regulator & Institution",
+  "aliases": [
+   "NABARD"
+  ],
+  "intro": [
+   "NABARD (set up 12 July 1982, Mumbai) focuses on agriculture and rural development - KCC, RRBs and rural cooperative banks (lecture notes)."
+  ],
+  "related": [
+   "sidbi",
+   "aifi",
+   "rbi"
+  ],
+  "core": true
+ },
+ {
+  "id": "sidbi",
+  "name": "SIDBI",
+  "type": "Regulator & Institution",
+  "aliases": [
+   "SIDBI"
+  ],
+  "intro": [
+   "SIDBI was set up on 2 April 1990, headquartered in Lucknow; CMD Manoj Mittal. It is the principal financial institution for MSME promotion, financing and development; Mudra is its subsidiary."
+  ],
+  "related": [
+   "nabard",
+   "aifi",
+   "mudra"
+  ],
+  "core": true
+ },
+ {
+  "id": "aifi",
+  "name": "All India Financial Institutions (EXIM, NHB)",
+  "type": "Regulator & Institution",
+  "aliases": [
+   "EXIM Bank",
+   "NHB",
+   "National Housing Bank",
+   "All India Financial Institutions",
+   "AIFI"
+  ],
+  "intro": [
+   "All India Financial Institutions compared in the notes: NABARD (agriculture/rural), SIDBI (MSME), EXIM Bank (export-import finance) and NHB (housing finance; HFC regulation moved to RBI in 2019)."
+  ],
+  "related": [
+   "nabard",
+   "sidbi",
+   "rbi"
+  ],
+  "core": true
+ },
+ {
+  "id": "irdai",
+  "name": "IRDAI & Insurance Structure",
+  "type": "Regulator & Institution",
+  "aliases": [
+   "IRDAI",
+   "IIBI",
+   "insurance regulator"
+  ],
+  "intro": [
+   "IRDAI regulates India's insurance sector: IRDA Act 1999, authority established 2000, headquarters Hyderabad."
+  ],
+  "related": [
+   "lic",
+   "pfrda",
+   "sebi"
+  ],
+  "core": true
+ },
+ {
+  "id": "lic",
+  "name": "LIC",
+  "type": "Regulator & Institution",
+  "aliases": [
+   "re:\\bLIC\\b(?! Housing)"
+  ],
+  "intro": [
+   "LIC is a public-sector life insurer, HQ Mumbai, regulated by IRDAI. LIC Housing Finance is a housing-finance company, not an insurer."
+  ],
+  "related": [
+   "irdai"
+  ],
+  "core": true
+ },
+ {
+  "id": "pfrda",
+  "name": "PFRDA, NPS & Pensions",
+  "type": "Regulator & Institution",
+  "aliases": [
+   "PFRDA",
+   "National Pension System",
+   "NPS",
+   "Pension Sahayak"
+  ],
+  "intro": [
+   "PFRDA regulates NPS and pension funds: established 2003, New Delhi; Chairperson Sivasubramanian Ramann (notes)."
+  ],
+  "related": [
+   "irdai",
+   "epfo",
+   "small-savings",
+   "pmjjby-pmsby-apy"
+  ],
+  "core": true
+ },
+ {
+  "id": "epfo",
+  "name": "EPFO",
+  "type": "Regulator & Institution",
+  "aliases": [
+   "EPFO",
+   "EPFO wage ceiling",
+   "UAN"
+  ],
+  "intro": [
+   "EPFO is headquartered in New Delhi (EPF, EPS, EDLI). The mandatory wage ceiling was raised from Rs 15,000 to Rs 25,000 a month from 17 Sep 2026."
+  ],
+  "related": [
+   "pfrda",
+   "small-savings"
+  ],
+  "core": true
+ },
+ {
+  "id": "small-savings",
+  "name": "Small Savings & Interest Rates",
+  "type": "Concept",
+  "aliases": [
+   "SCSS",
+   "Sukanya",
+   "PPF",
+   "NSC",
+   "Small-savings",
+   "small-savings",
+   "small savings",
+   "MIS"
+  ],
+  "intro": [
+   "Small-savings rates for Q3 FY 2026-27 (1 Oct - 31 Dec 2026) were left unchanged: SCSS and Sukanya Samriddhi 8.2%; PPF 7.1%; NSC 7.7%; MIS 7.4%."
+  ],
+  "related": [
+   "pfrda",
+   "epfo"
+  ]
+ },
+ {
+  "id": "ministry-of-finance",
+  "name": "Ministry of Finance & DFS",
+  "type": "Regulator & Institution",
+  "aliases": [
+   "Ministry of Finance",
+   "Department of Financial Services",
+   "DFS",
+   "Nirmala Sitharaman",
+   "High-Level Committee on Banking",
+   "High Level Committee on Banking"
+  ],
+  "intro": [
+   "The Ministry of Finance (Minister: Nirmala Sitharaman in the notes' 21 Oct 2026 snapshot) oversees PMJDY, PMJJBY, PMSBY, APY, MUDRA and the Financial Inclusion Saturation Campaign."
+  ],
+  "related": [
+   "pmjdy",
+   "mudra",
+   "rbi"
+  ],
+  "core": true
+ },
+ {
+  "id": "banks",
+  "name": "Banks & Bank Tie-ups",
+  "type": "Regulator & Institution",
+  "aliases": [
+   "Bank of Baroda",
+   "PNB",
+   "Punjab National Bank",
+   "Mizuho",
+   "HDFC Bank",
+   "ICICI Bank",
+   "DBS",
+   "SBI Life",
+   "public sector banks",
+   "PSBs"
+  ],
+  "intro": [
+   "Bank tie-ups recorded in the notes include Bank of Baroda - Mizuho Bank (M&A financing MoU) and PNB - Indian Army (LUXURA Metal / Parakram cards) and PNB - BHASHINI."
+  ],
+  "related": [
+   "rbi",
+   "lic"
+  ]
+ },
+ {
+  "id": "imf",
+  "name": "IMF & World Economic Outlook",
+  "type": "International Organisation",
+  "aliases": [
+   "IMF",
+   "WEO",
+   "World Economic Outlook"
+  ],
+  "intro": [
+   "The IMF's World Economic Outlook (WEO) forecasts: July 2026 update 3.0% global growth for 2026 and 3.4% for 2027; October 2026 edition 3.1% for 2026 and 3.4% for 2027. Always attach the vintage to the figure."
+  ],
+  "related": [
+   "world-bank",
+   "inflation",
+   "reports"
+  ],
+  "core": true,
+  "hot": true
+ },
+ {
+  "id": "world-bank",
+  "name": "World Bank & Global Economic Prospects",
+  "type": "International Organisation",
+  "aliases": [
+   "World Bank",
+   "GEP",
+   "Global Economic Prospects"
+  ],
+  "intro": [
+   "The World Bank publishes the semi-annual Global Economic Prospects (GEP). Learn publisher + report; compare with the IMF's WEO."
+  ],
+  "related": [
+   "imf",
+   "reports"
+  ],
+  "core": true
+ },
+ {
+  "id": "adb",
+  "name": "Asian Development Bank (ADB)",
+  "type": "International Organisation",
+  "aliases": [
+   "ADB",
+   "Asian Development Bank"
+  ],
+  "intro": [
+   "ADB approved a USD 850 million loan for PM Surya Ghar on 28 Jul 2026. ADB headquarters: Manila."
+  ],
+  "related": [
+   "pm-surya-ghar",
+   "imf"
+  ],
+  "core": true
+ },
+ {
+  "id": "unesco",
+  "name": "UNESCO & World Heritage",
+  "type": "International Organisation",
+  "aliases": [
+   "UNESCO",
+   "World Heritage",
+   "Sarnath",
+   "Dhamek Stupa"
+  ],
+  "intro": [
+   "UNESCO: HQ Paris, founded 16 Nov 1945. Sarnath (Ancient Buddhist Site) became India's 45th World Heritage Site on 25 Jul 2026."
+  ],
+  "related": [
+   "ramsar"
+  ],
+  "core": true,
+  "hot": true
+ },
+ {
+  "id": "ramsar",
+  "name": "Ramsar Sites & Wetlands",
+  "type": "Static GK",
+  "aliases": [
+   "Ramsar",
+   "Surha Tal",
+   "Glaw Lake",
+   "Sundarban Wetland"
+  ],
+  "intro": [
+   "India's Ramsar tally in the notes: 100 (Surha Tal, June 2026), 101 (Glaw Lake, Aug 2026), 103 (Sukhna Wetland and Sauj Jheel, 15 Oct 2026). Largest by area: Sundarban Wetland, West Bengal."
+  ],
+  "related": [
+   "unesco"
+  ],
+  "hot": true
+ },
+ {
+  "id": "reports",
+  "name": "Reports, Indices & Rankings",
+  "type": "Report & Index",
+  "aliases": [
+   "Swachh Vayu Survekshan",
+   "Global rank",
+   "Gini",
+   "Climate Change Performance Index",
+   "Trend and Progress",
+   "Report on Currency and Finance",
+   "RCF"
+  ],
+  "intro": [
+   "Report-publisher pairs: IMF = WEO; World Bank = GEP; RBI = Trend and Progress of Banking in India and Report on Currency and Finance (separate annual publications)."
+  ],
+  "related": [
+   "imf",
+   "world-bank",
+   "rbi"
+  ]
+ },
+ {
+  "id": "msp",
+  "name": "MSP & Crop Seasons",
+  "type": "Concept",
+  "aliases": [
+   "MSP",
+   "Minimum Support Price",
+   "Rabi MSP",
+   "Kharif",
+   "Rabi"
+  ],
+  "intro": [
+   "MSP covers 22 mandated crops (14 kharif + 6 rabi + 2 commercial), approved by CCEA. Rabi MSP 2027-28 (30 Sep 2026): wheat Rs 2,610 per quintal (+Rs 25); safflower highest absolute rise Rs 675."
+  ],
+  "related": [
+   "pm-kisan",
+   "pmfby"
+  ],
+  "core": true
+ },
+ {
+  "id": "psu-status",
+  "name": "PSU Status: Maharatna, Navratna, Miniratna",
+  "type": "Concept",
+  "aliases": [
+   "Navratna",
+   "Maharatna",
+   "Miniratna",
+   "CPSE",
+   "CPCL",
+   "GRSE"
+  ],
+  "intro": [
+   "Maharatna, Navratna and Miniratna are separate PSU status categories. CPCL was reported as the 28th Navratna CPSE (June 2026); GRSE is also mentioned - learn company + status + date."
+  ],
+  "related": [
+   "ramsar"
+  ]
+ },
+ {
+  "id": "sports",
+  "name": "Sports Events & Medal Tallies",
+  "type": "Event & Award",
+  "aliases": [
+   "Asian Games",
+   "Commonwealth Games",
+   "Olympic",
+   "Paris 2024",
+   "Lovlina",
+   "Archery World Cup"
+  ],
+  "intro": [
+   "Asian Games 2026 (Aichi-Nagoya): India 4th with 85 medals. Commonwealth Games 2026 (Glasgow): India 4th with 39 medals; 2030 host Ahmedabad. Paris 2024: 6 medals."
+  ],
+  "related": [
+   "awards"
+  ],
+  "core": true,
+  "hot": true
+ },
+ {
+  "id": "awards",
+  "name": "Awards & Honours",
+  "type": "Event & Award",
+  "aliases": [
+   "Phalke",
+   "National Film Awards",
+   "Sahitya Akademi",
+   "Ashoka Chakra",
+   "Kirti Chakra",
+   "Shaurya Chakra"
+  ],
+  "intro": [
+   "Dadasaheb Phalke Award 2024: Anant Nag (conferred 22 Sep 2026 at Ekta Nagar). Peacetime gallantry awards in order: Ashoka Chakra, Kirti Chakra, Shaurya Chakra."
+  ],
+  "related": [
+   "sports"
+  ]
+ },
+ {
+  "id": "people",
+  "name": "Important Personalities & Appointments",
+  "type": "Personality",
+  "aliases": [
+   "Sanjay Malhotra",
+   "NS Raja Subramani",
+   "Suresh N. Patel",
+   "Suresh Patel",
+   "Anant Nag",
+   "Lovlina Borgohain",
+   "Dhiraj Bommadevara",
+   "Tuhin Kanta Pandey",
+   "Shivraj Singh Chouhan",
+   "Manoj Mittal",
+   "Sivasubramanian Ramann",
+   "CDS",
+   "Deepak Kumar Goswami",
+   "Droupadi Murmu"
+  ],
+  "intro": [
+   "People who appear in the supplied notes with a clear exam link: RBI Governor, CDS, committee chairs, award winners and ministers. The directory below links each person to the source item."
+  ],
+  "related": [
+   "rbi",
+   "sebi"
+  ],
+  "core": true
+ },
+ {
+  "id": "latitudes",
+  "name": "Latitudes, Tropics & the Equator",
+  "type": "Static GK",
+  "aliases": [
+   "Tropic of Cancer",
+   "Tropic of Capricorn",
+   "Equator",
+   "latitude",
+   "Arctic Circle",
+   "Antarctic Circle"
+  ],
+  "intro": [
+   "Five major latitude lines: Arctic Circle 66.5N, Tropic of Cancer 23.5N, Equator 0, Tropic of Capricorn 23.5S, Antarctic Circle 66.5S. The Tropic of Cancer crosses eight Indian states."
+  ],
+  "related": [
+   "time-zones"
+  ],
+  "core": true
+ },
+ {
+  "id": "time-zones",
+  "name": "Indian Standard Time, Meridians & Time",
+  "type": "Static GK",
+  "aliases": [
+   "IST",
+   "Indian Standard Time",
+   "Prime Meridian",
+   "International Date Line",
+   "Point Nemo"
+  ],
+  "intro": [
+   "Indian Standard Meridian = 82 deg 30' E near Mirzapur, Uttar Pradesh; IST = UTC + 5:30. Legal Metrology (IST) Rules 2026 were notified on 27 Aug 2026."
+  ],
+  "related": [
+   "latitudes"
+  ],
+  "core": true
+ },
+ {
+  "id": "straits",
+  "name": "Straits, Canals, Seas & Gulfs",
+  "type": "Static GK",
+  "aliases": [
+   "Strait",
+   "Suez",
+   "Panama",
+   "Canal",
+   "Gulf of",
+   "Strait of"
+  ],
+  "intro": [
+   "Straits, canals, seas and gulfs with the water bodies they connect - see the comparison tables."
+  ],
+  "related": [
+   "latitudes"
+  ]
+ },
+ {
+  "id": "climate",
+  "name": "El Nino, La Nina & Ring of Fire",
+  "type": "Static GK",
+  "aliases": [
+   "El Nino",
+   "La Nina",
+   "Ring of Fire"
+  ],
+  "intro": [
+   "El Nino = unusual warming of central/eastern equatorial Pacific surface waters; La Nina = unusual cooling of the same region (ENSO = El Nino-Southern Oscillation). Ring of Fire = horseshoe belt around the Pacific with earthquakes and volcanoes from plate boundaries."
+  ],
+  "related": [
+   "latitudes"
+  ]
+ },
+ {
+  "id": "festivals",
+  "name": "Festivals of India",
+  "type": "Static GK",
+  "aliases": [
+   "Hornbill",
+   "Bathukamma",
+   "Chapchar Kut",
+   "Onam",
+   "Pongal",
+   "Wangala",
+   "Bihu"
+  ],
+  "intro": [
+   "State-wise festival list transcribed from the handwritten festivals page; Hornbill (Nagaland) is marked as the 'Festival of Festivals'."
+  ],
+  "related": [
+   "unesco"
+  ]
+ },
+ {
+  "id": "space",
+  "name": "Space & Science Missions",
+  "type": "Concept",
+  "aliases": [
+   "ISRO",
+   "TRISHNA",
+   "CNES",
+   "ORV Sagar Manthan",
+   "International Space Summit"
+  ],
+  "intro": [
+   "TRISHNA is an ISRO-CNES (France) mission. ORV Sagar Manthan (ocean research vessel built by GRSE for NCPOR) is not the offshore exploration scheme Samudra Manthan."
+  ],
+  "related": [
+   "psu-status"
+  ]
+ },
+ {
+  "id": "gdp",
+  "name": "GDP, IIP & Government Accounts",
+  "type": "Concept",
+  "aliases": [
+   "GDP",
+   "IIP",
+   "Index of Industrial Production",
+   "Monthly Accounts",
+   "Monthly Review of Accounts",
+   "fiscal deficit",
+   "Gross Domestic Product"
+  ],
+  "intro": [
+   "Growth figures recorded in the notes and PIB releases: Q1 FY27 GDP growth 7.8% (lecture notes); Q2 FY 2026-27 real GDP growth 7.9% and nominal GDP growth 12.5% (MoSPI release, 30 Nov 2026); IIP growth 13.2% in October 2026 (quick estimate).",
+   "RBI and the World Bank growth projections for FY27 are also noted: the World Bank raised India's FY27 forecast to 7.1% (lecture notes)."
+  ],
+  "related": [
+   "inflation",
+   "imf",
+   "rbi",
+   "world-bank"
+  ],
+  "core": true,
+  "hot": true
+ },
+ {
+  "id": "defence-cooperation",
+  "name": "Defence Cooperation & Procurement",
+  "type": "Concept",
+  "aliases": [
+   "JDCC",
+   "Joint Defence Cooperation Committee",
+   "BEML",
+   "Ministry of Defence",
+   "Indian Army",
+   "Indian Navy",
+   "Sea Vigil",
+   "CyberEx"
+  ],
+  "intro": [
+   "Defence items from PIB (Nov-Dec 2026): 5th India-Tanzania JDCC (Jaipur, 1-3 Dec), 6th India-Philippines JDCC (New Delhi, 30 Nov), MoD contract with BEML for Self-Propelled Mine Buriers worth about Rs 767 crore (3 Dec), Sea Vigil-26 coastal defence exercise (5-26 Nov) and CyberEx-2026 (from 30 Nov)."
+  ],
+  "related": [
+   "psu-status",
+   "space",
+   "people"
+  ],
+  "core": true
+ }
+]
